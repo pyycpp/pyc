@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Model files (too large for GitHub)
+*.pt
+*.onnx
+*.pth
+*.h5
+*.pkl
+*.pickle
+
+# Dataset files
+screenshots/
+labels/
+dataset/
+images/
+
+# Training outputs
+runs/
+weights/
+checkpoints/
+
+# Logs
+*.log
+*.txt
+debug_log.txt
+screenshot_tool.log
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cache
+*.cache
+train.cache
+val.cache
+
+# History
+history.json
+
+# Test files (optional, uncomment if you don't want to upload test files)
+# test_*.py
+# *_test.py

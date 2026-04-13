@@ -1,0 +1,61 @@
+# YOLOv8 数据集配置文件
+# 用于验证码识别模型训练
+
+# 数据集根目录路径
+# 可以使用相对路径或绝对路径
+path: ./datasets/captcha
+
+# 训练集图像目录（相对于 path）
+train: images/train
+
+# 验证集图像目录（相对于 path）
+val: images/val
+
+# 测试集图像目录（可选）
+# test: images/test
+
+# 类别数量
+nc: 10
+
+# 类别名称列表
+# 请根据您的实际验证码字符修改类别名称
+names:
+  0: '0'
+  1: '1'
+  2: '2'
+  3: '3'
+  4: '4'
+  5: '5'
+  6: '6'
+  7: '7'
+  8: '8'
+  9: '9'
+
+# 数据集说明:
+# ----------------------------
+# 目录结构示例:
+# datasets/
+#   captcha/
+#     images/
+#       train/
+#         img001.jpg
+#         img002.jpg
+#         ...
+#       val/
+#         img101.jpg
+#         img102.jpg
+#         ...
+#     labels/
+#       train/
+#         img001.txt
+#         img002.txt
+#         ...
+#       val/
+#         img101.txt
+#         img102.txt
+#         ...
+#
+# 标注文件格式 (YOLO 格式):
+# 每行: class_id x_center y_center width height
+# 所有值都是归一化的 (0-1)
+# ----------------------------
