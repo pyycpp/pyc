@@ -32,9 +32,8 @@ env/
 *.swo
 *~
 
-# Model files (too large for GitHub)
-*.pt
-*.onnx
+# Model files (using Git LFS for large files)
+# *.pt and *.onnx are tracked by Git LFS
 *.pth
 *.h5
 *.pkl
